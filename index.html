@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Milestones | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="theme-toggle-container">
+    <button id="theme-toggle" aria-label="Toggle theme">
+      <span class="toggle-icon">🌓</span> <span class="toggle-text">Invert Mood</span>
+    </button>
+  </div>
+
+  <header class="hero-section">
+    <div class="container">
+      <p class="hero-subtitle">TRIPLE T</p>
+      <h1 class="hero-title">My <span>Milestones</span></h1>
+      <p class="hero-lead">Come delve into my never ending wierd life.</p>
+      <a href="#gallery" class="btn-scroll">Explore Gallery</a>
+    </div>
+  </header>
+
+  <main id="gallery" class="gallery-section container">
+    <div class="gallery-grid">
+      
+      <div class="card scroll-reveal">
+        <div class="card-image-wrapper">
+          <img src="images/762f51fb-d676-459b-86a2-ce0797010f2a.jpg" alt="Milestone One Description" class="gallery-img">
+          <div class="card-overlay">
+            <span class="zoom-icon">View Details</span>
+          </div>
+        </div>
+        <div class="card-content">
+          <span class="card-date">February 2024</span>
+          <h3 class="card-title">Won Best Song Writer Band Award</h3>
+          <p class="card-desc">Musicality at its finest.</p>
+        </div>
+      </div>
+
+      <div class="card scroll-reveal">
+        <div class="card-image-wrapper">
+          <img src="images/32482764-a492-4dc5-9df4-2697088f0732.jpg" alt="Milestone Two Description" class="gallery-img">
+          <div class="card-overlay">
+            <span class="zoom-icon">View Details</span>
+          </div>
+        </div>
+        <div class="card-content">
+          <span class="card-date">April 2024</span>
+          <h3 class="card-title">Won 2nd Best Research Paper Award Colloquium 2024</h3>
+          <p class="card-desc">Factors that Influenced Student Preferences for Class Mobility During Post-Pandemic Education. Our study.</p>
+        </div>
+      </div>
+
+      <div class="card scroll-reveal">
+        <div class="card-image-wrapper">
+          <img src="images/71f1add8-853f-4932-8eb7-864fc6a5c3fb.jpg" alt="Milestone Three Description" class="gallery-img">
+          <div class="card-overlay">
+            <span class="zoom-icon">View Details</span>
+          </div>
+        </div>
+        <div class="card-content">
+          <span class="card-date">May 2024</span>
+          <h3 class="card-title">Graduated Senior High School</h3>
+          <p class="card-desc">One step at a time.</p>
+        </div>
+      </div>
+
+      </div>
+  </main>
+
+  <div id="lightbox" class="lightbox-modal">
+    <span class="close-btn">&times;</span>
+    <div class="lightbox-content-wrapper">
+      <img class="lightbox-img" id="lightbox-img" src="" alt="Zoomed view">
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 My Milestones Portfolio. Built with minimalist precision.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
